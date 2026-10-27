@@ -1,9 +1,11 @@
-# Sprint Goals (Sprint 1 a 5)
+# Sprint Goals (Sprint 1 a 8)
 
 Cada sprint tiene su milestone con las historias reales en el
 [Product Backlog](https://github.com/TomasPosada2/talent-matchmaker-ai/issues).
-Los entregables detallados de cada sprint (qué se hizo, resultados verificados,
-observaciones del equipo) están en `entregables/Sprint N/` del repositorio.
+El tablero con el estado de cada historia está en
+[GitHub Projects](https://github.com/users/TomasPosada2/projects/1) y el
+resumen de cada Sprint Review en
+[`SPRINT_REVIEW.md`](https://github.com/TomasPosada2/talent-matchmaker-ai/blob/main/SPRINT_REVIEW.md).
 
 ## Sprint 1 — Ingesta y extracción trazable
 
@@ -77,6 +79,55 @@ automatizadas en verde. Milestone:
 [Sprint 5](https://github.com/TomasPosada2/talent-matchmaker-ai/milestone/5)
 (10/10 issues cerrados).
 
----
+## Sprint 6 — Experiencia del recruiter
 
-Ver la meta y las historias del sprint en curso en [Sprint 6 Plan](Sprint-6-Plan).
+> Darle una interfaz al sistema: un dashboard donde el recruiter inicia
+> sesión, consulta y filtra candidatos, crea vacantes y ve el ranking con la
+> evidencia de cada decisión.
+
+**Cerrado con:** dashboard en Streamlit (HU-18) con login (#56), roles
+recruiter/admin (#55), filtros de candidatos (#52), creación de vacantes
+(#54), ranking con evidencia y modo demostración sin IA (#53), notificaciones
+(#57), analítica (#58) y diseño responsive (#60). 174 pruebas. Milestone:
+[Sprint 6](https://github.com/TomasPosada2/talent-matchmaker-ai/milestone/6)
+(10/10 issues cerrados).
+
+## Sprint 7 — Endurecimiento y lanzamiento
+
+> Dejar el sistema listo para operar con datos reales: automatizado,
+> desplegable con un comando, seguro, monitoreado, recuperable y documentado.
+
+**Cerrado con:** CI en cada PR (#64), despliegue con Docker Compose y HTTPS
+(#65), revisión OWASP Top 10 que cerró el registro público (#61), privacidad
+y derecho de supresión (#63), monitoreo y alertas (#66), backups con
+restauración probada (#67), pruebas de carga (#62), auditoría de
+accesibilidad (#59) y documentación (#69). 215 pruebas. Milestone:
+[Sprint 7](https://github.com/TomasPosada2/talent-matchmaker-ai/milestone/7)
+(8/8 issues cerrados; la UAT #68 y la retrospectiva #70 pasaron al Sprint 8).
+
+## Sprint 8 — Conexión con Gmail y asistente (en curso)
+
+> Conectar la aplicación a una bandeja real de Gmail para recibir los CVs y
+> agregar un asistente conversacional donde el recruiter pregunta en lenguaje
+> natural por los candidatos y las vacantes, sin perder la trazabilidad.
+
+**Avance al Sprint Review del 27 de octubre:**
+
+- **Conexión real con Gmail (#86):** filtro de correos (`GMAIL_QUERY`),
+  autorización guiada y estado de la conexión en el dashboard. Verificado
+  con una bandeja real (#76): un CV enviado por correo quedó en PostgreSQL en
+  menos de un minuto.
+- **Asistente (#87):** botón flotante en todas las pantallas; Claude responde
+  con herramientas de solo lectura y cita la evidencia de cada CV. Verificado
+  con preguntas reales contra la base de datos.
+- **Ranking con IA verificado con un modelo real (#75):** la prueba encontró y
+  corrigió dos defectos que las pruebas con dobles no veían.
+- 258 pruebas. Código en el
+  [PR #88](https://github.com/TomasPosada2/talent-matchmaker-ai/pull/88).
+
+Pendiente en el Sprint 8: aviso de privacidad (#74), despliegue en servidor
+(#77), copia externa de backups (#78), UAT con reclutadores (#68) y
+retrospectiva (#70). Milestone:
+[Sprint 8](https://github.com/TomasPosada2/talent-matchmaker-ai/milestone/8).
+
+Lo que viene después está en [Future Work](Future-Work).

@@ -21,10 +21,19 @@ el dato no está en el documento de origen, queda en `null`.
 | Repositorio | https://github.com/TomasPosada2/talent-matchmaker-ai |
 | Product Backlog (issues) | https://github.com/TomasPosada2/talent-matchmaker-ai/issues |
 | Milestones (por sprint) | https://github.com/TomasPosada2/talent-matchmaker-ai/milestones |
+| Tablero (GitHub Projects) | https://github.com/users/TomasPosada2/projects/1 |
+| Documentación técnica | https://github.com/TomasPosada2/talent-matchmaker-ai/tree/main/docs |
 
 ## Páginas de este wiki
 
 - [Product Goal](Product-Goal) — la meta de producto completa
-- [Sprint Goals (1-5)](Sprint-Goals) — qué se propuso y qué se cerró en cada sprint
-- [Architecture](Architecture) — diagrama de arquitectura de la solución
-- [Sprint 6 Plan](Sprint-6-Plan) — meta e historias del sprint en curso
+- [Sprint Goals (1-8)](Sprint-Goals) — qué se propuso y qué se cerró en cada sprint
+- [Architecture](Architecture) — arquitectura, cómo funciona el agente y el asistente
+- [Future Work](Future-Work) — lo que falta y el backlog priorizado
+
+## Cómo probarlo
+
+`docker compose up -d --build` y luego
+`docker compose run --rm api python scripts/seed_demo.py`; el dashboard queda
+en http://localhost:8501. Guía completa en el
+[runbook](https://github.com/TomasPosada2/talent-matchmaker-ai/blob/main/docs/runbook.md).

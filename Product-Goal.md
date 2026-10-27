@@ -37,7 +37,11 @@ la anterior:
    estructurado, protección contra prompt injection, puntaje de confianza.
 5. **Plataforma real** (Sprint 5) — correo real (Gmail), persistencia en
    PostgreSQL, API REST con autenticación, escaneo de malware.
-6. **Experiencia de producto para el recruiter** (Sprint 6, en curso) — un
-   dashboard web sobre la plataforma ya construida.
+6. **Experiencia de producto para el recruiter** (Sprint 6) — un dashboard
+   web sobre la plataforma ya construida.
+7. **Listo para operar** (Sprint 7) — CI, Docker, seguridad, privacidad,
+   monitoreo, backups y documentación.
+8. **Conexión real y asistente** (Sprint 8, en curso) — CVs que llegan solos
+   desde Gmail y un asistente que responde preguntas citando la evidencia.
 
 Ver el detalle de cada sprint en [Sprint Goals](Sprint-Goals).
